@@ -3,3 +3,4 @@ version: '1.0-SNAPSHOT'
 main: com.example.pikkeru.Pikkeru
 api-version: '1.21'
 description: 3x3 mining with diamond pickaxe
+author: あなたの名前
